@@ -1,0 +1,38 @@
+Loaded miniconda shell environment for bash
+Threshold 0.70 -> Best AUC: 0.7546
+Threshold 0.80 -> Best AUC: 0.7616
+Threshold 0.90 -> Best AUC: 0.7736
+
+Best threshold 0.9 with AUC 0.7736
+Retaining 15 features out of 15
+Threshold 0.70 -> Best AUC: 0.7546
+Threshold 0.80 -> Best AUC: 0.7616
+Threshold 0.90 -> Best AUC: 0.7736
+
+Best threshold 0.9 with AUC 0.7736
+Retaining 15 features out of 15
+Final selected features:
+ - avg_n_models
+ - num_unique_contacts
+ - iptm_max
+ - best_pae_max
+ - best_ptm
+ - peptide_plddt
+ - best_all_disorder_percent
+ - best_unfiltered_if_pae_mean
+ - total_aa_length
+ - best_h_bond_percent
+ - best_salt_bridge_percent
+ - best_other_contact_percent
+ - best_pae_diff_mean
+ - best_plddt_diff_mean
+ - cosine_similarity
+Saved fold metrics to 'fold_metrics_chai_corr.csv'
+Total runtime: 71.37 seconds
+Saved fold size plot to 'fold_sizes_chai_corr.png'
+Saved positives vs. negatives plot to 'fold_pos_neg_chai_corr.png'
+Saved feature importances with stability to 'feature_importance_chai_corr_strict.csv'
+OOF AUC (no leakage): 0.765
+ROC curve saved to 'roc_curve_oof_chai_corr.png'
+Total runtime: 71.76 seconds
+Saved predictions to 'predictions.csv'

@@ -1,0 +1,606 @@
+Loaded miniconda shell environment for bash
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/metrics/_ranking.py:379: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1108: UserWarning: One or more of the test scores are non-finite: [nan]
+  warnings.warn(
+Feature 'avg_n_models' -> AUC: 0.680
+Feature 'max_n_models' -> AUC: 0.631
+Feature 'num_contacts_with_max_n_models' -> AUC: 0.659
+Feature 'num_unique_contacts' -> AUC: 0.600
+Feature 'mean_contacts_across_predictions' -> AUC: 0.640
+Feature 'min_contacts_across_predictions' -> AUC: 0.613
+Feature 'iptm_max' -> AUC: 0.764
+Feature 'best_num_residue_contacts' -> AUC: 0.627
+Feature 'best_if_residues' -> AUC: 0.644
+Feature 'best_plddt_max' -> AUC: 0.720
+Feature 'best_pae_max' -> AUC: 0.663
+Feature 'best_ptm' -> AUC: 0.447
+Feature 'best_iptm' -> AUC: 0.742
+Feature 'best_contact_score_max' -> AUC: 0.668
+Feature 'best_if_residues_percent' -> AUC: 0.616
+Feature 'peptide_plddt' -> AUC: 0.704
+Feature 'best_all_disorder_percent' -> AUC: 0.522
+Feature 'best_unfiltered_if_pae_mean' -> AUC: 0.708
+Feature 'contacts_per_pae' -> AUC: 0.666
+Feature 'total_aa_length' -> AUC: 0.493
+Feature 'best_backbone_percent' -> AUC: 0.421
+Feature 'best_replusive_contact_percent' -> AUC: 0.421
+Feature 'best_h_bond_percent' -> AUC: 0.640
+Feature 'best_salt_bridge_percent' -> AUC: 0.736
+Feature 'best_other_contact_percent' -> AUC: 0.690
+Feature 'best_pae_diff_mean' -> AUC: 0.622
+Feature 'best_plddt_diff_mean' -> AUC: 0.685
+Feature 'best_atom_contacts_per_residue_avg' -> AUC: 0.622
+Feature 'LIS_max' -> AUC: 0.727
+Feature 'LIA_max' -> AUC: 0.590
+✅ Adding feature 'iptm_max' with AUC = 0.764
+Feature 'avg_n_models' -> AUC: 0.741
+Feature 'max_n_models' -> AUC: 0.748
+Feature 'num_contacts_with_max_n_models' -> AUC: 0.730
+Feature 'num_unique_contacts' -> AUC: 0.703
+Feature 'mean_contacts_across_predictions' -> AUC: 0.719
+Feature 'min_contacts_across_predictions' -> AUC: 0.720
+Feature 'best_num_residue_contacts' -> AUC: 0.703
+Feature 'best_if_residues' -> AUC: 0.715
+Feature 'best_plddt_max' -> AUC: 0.706
+Feature 'best_pae_max' -> AUC: 0.765
+Feature 'best_ptm' -> AUC: 0.757
+Feature 'best_iptm' -> AUC: 0.753
+Feature 'best_contact_score_max' -> AUC: 0.714
+Feature 'best_if_residues_percent' -> AUC: 0.716
+Feature 'peptide_plddt' -> AUC: 0.752
+Feature 'best_all_disorder_percent' -> AUC: 0.769
+Feature 'best_unfiltered_if_pae_mean' -> AUC: 0.713
+Feature 'contacts_per_pae' -> AUC: 0.717
+Feature 'total_aa_length' -> AUC: 0.726
+Feature 'best_backbone_percent' -> AUC: 0.764
+Feature 'best_replusive_contact_percent' -> AUC: 0.764
+Feature 'best_h_bond_percent' -> AUC: 0.748
+Feature 'best_salt_bridge_percent' -> AUC: 0.773
+Feature 'best_other_contact_percent' -> AUC: 0.765
+Feature 'best_pae_diff_mean' -> AUC: 0.754
+Feature 'best_plddt_diff_mean' -> AUC: 0.742
+Feature 'best_atom_contacts_per_residue_avg' -> AUC: 0.740
+Feature 'LIS_max' -> AUC: 0.717
+Feature 'LIA_max' -> AUC: 0.753
+✅ Adding feature 'best_salt_bridge_percent' with AUC = 0.773
+Feature 'avg_n_models' -> AUC: 0.766
+Feature 'max_n_models' -> AUC: 0.776
+Feature 'num_contacts_with_max_n_models' -> AUC: 0.765
+Feature 'num_unique_contacts' -> AUC: 0.749
+Feature 'mean_contacts_across_predictions' -> AUC: 0.769
+Feature 'min_contacts_across_predictions' -> AUC: 0.758
+Feature 'best_num_residue_contacts' -> AUC: 0.757
+Feature 'best_if_residues' -> AUC: 0.758
+Feature 'best_plddt_max' -> AUC: 0.755
+Feature 'best_pae_max' -> AUC: 0.786
+Feature 'best_ptm' -> AUC: 0.778
+Feature 'best_iptm' -> AUC: 0.771
+Feature 'best_contact_score_max' -> AUC: 0.756
+Feature 'best_if_residues_percent' -> AUC: 0.760
+Feature 'peptide_plddt' -> AUC: 0.770
+Feature 'best_all_disorder_percent' -> AUC: 0.783
+Feature 'best_unfiltered_if_pae_mean' -> AUC: 0.753
+Feature 'contacts_per_pae' -> AUC: 0.757
+Feature 'total_aa_length' -> AUC: 0.750
+Feature 'best_backbone_percent' -> AUC: 0.775
+Feature 'best_replusive_contact_percent' -> AUC: 0.775
+Feature 'best_h_bond_percent' -> AUC: 0.777
+Feature 'best_other_contact_percent' -> AUC: 0.787
+Feature 'best_pae_diff_mean' -> AUC: 0.779
+Feature 'best_plddt_diff_mean' -> AUC: 0.779
+Feature 'best_atom_contacts_per_residue_avg' -> AUC: 0.766
+Feature 'LIS_max' -> AUC: 0.751
+Feature 'LIA_max' -> AUC: 0.778
+✅ Adding feature 'best_other_contact_percent' with AUC = 0.787
+Feature 'avg_n_models' -> AUC: 0.767
+Feature 'max_n_models' -> AUC: 0.787
+Feature 'num_contacts_with_max_n_models' -> AUC: 0.764
+Feature 'num_unique_contacts' -> AUC: 0.757
+Feature 'mean_contacts_across_predictions' -> AUC: 0.775
+Feature 'min_contacts_across_predictions' -> AUC: 0.761
+Feature 'best_num_residue_contacts' -> AUC: 0.760
+Feature 'best_if_residues' -> AUC: 0.763
+Feature 'best_plddt_max' -> AUC: 0.755
+Feature 'best_pae_max' -> AUC: 0.787
+Feature 'best_ptm' -> AUC: 0.778
+Feature 'best_iptm' -> AUC: 0.782
+Feature 'best_contact_score_max' -> AUC: 0.764
+Feature 'best_if_residues_percent' -> AUC: 0.762
+Feature 'peptide_plddt' -> AUC: 0.776
+Feature 'best_all_disorder_percent' -> AUC: 0.784
+Feature 'best_unfiltered_if_pae_mean' -> AUC: 0.754
+Feature 'contacts_per_pae' -> AUC: 0.760
+Feature 'total_aa_length' -> AUC: 0.764
+Feature 'best_backbone_percent' -> AUC: 0.786
+Feature 'best_replusive_contact_percent' -> AUC: 0.786
+Feature 'best_h_bond_percent' -> AUC: 0.783
+Feature 'best_pae_diff_mean' -> AUC: 0.779
+Feature 'best_plddt_diff_mean' -> AUC: 0.782
+Feature 'best_atom_contacts_per_residue_avg' -> AUC: 0.774
+Feature 'LIS_max' -> AUC: 0.752
+Feature 'LIA_max' -> AUC: 0.784
+No significant improvement. Stopping forward selection.
+
+🔎 Final selected features:
+ - iptm_max
+ - best_salt_bridge_percent
+ - best_other_contact_percent
+
+🔍 OOF AUC (gene-disjoint, stratified): 0.797
+📈 ROC curve saved to '/projects/ilfgrid/data/carlo/thesis/rf-score/plots/rf_strict/elegans/roc_curve_cv_elegans_strict_forward.png'
+
+📊 Label distribution per fold:
+ - Fold 0: 0 positive, 254 negative
+ - Fold 1: 1 positive, 253 negative
+ - Fold 2: 10 positive, 752 negative
+ - Fold 3: 196 positive, 6662 negative
+ - Fold 4: 118 positive, 7502 negative
+📊 Fold distribution plot saved to '/projects/ilfgrid/data/carlo/thesis/rf-score/plots/rf_strict/elegans/gpcr_fold_distribution_elegans_strict_forward.png'
+
+✅ Final model trained and saved to '/projects/ilfgrid/data/carlo/thesis/rf-score/model_param/elegans_strict_forward_model.joblib'
+Total runtime: 1315.36 seconds
+
+🔎 Final Feature Importances:
+                   Feature  Importance
+                  iptm_max    0.462232
+  best_salt_bridge_percent    0.334163
+best_other_contact_percent    0.203606
+
+✅ Feature importances saved to '/projects/ilfgrid/data/carlo/thesis/rf-score/table/rf_strict/feature_importance_elegans_strict_forward.csv'

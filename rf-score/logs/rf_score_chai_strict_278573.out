@@ -1,0 +1,71 @@
+Loaded miniconda shell environment for bash
+Best hyperparameters:
+ - bootstrap: True
+ - criterion: log_loss
+ - max_depth: 5
+ - min_samples_split: 5
+ - n_estimators: 200
+Retaining 32 features out of 37
+Best hyperparameters:
+ - bootstrap: True
+ - criterion: log_loss
+ - max_depth: 5
+ - min_samples_split: 5
+ - n_estimators: 250
+Retaining 32 features out of 32
+Final selected features:
+ - avg_n_models
+ - num_contacts_with_max_n_models
+ - num_unique_contacts
+ - mean_contacts_across_predictions
+ - min_contacts_across_predictions
+ - iptm_mean
+ - iptm_min
+ - iptm_max
+ - best_num_residue_contacts
+ - best_if_residues
+ - best_plddt_max
+ - best_plddt_avg
+ - best_plddt_min
+ - best_pae_min
+ - best_pae_avg
+ - best_pae_max
+ - best_ptm
+ - best_iptm
+ - best_contact_score_max
+ - best_contact_score_avg
+ - best_contact_score_median
+ - best_if_residues_percent
+ - peptide_plddt
+ - best_all_disorder_percent
+ - best_unfiltered_if_pae_mean
+ - contacts_per_pae
+ - total_aa_length
+ - best_salt_bridge_percent
+ - best_pae_diff_mean
+ - best_plddt_diff_mean
+ - best_atom_contacts_per_residue_avg
+ - cosine_similarity
+Saved fold metrics to 'fold_metrics_chai.csv'
+Total runtime: 40.58 seconds
+Saved fold size plot to 'fold_sizes_chai.png'
+Saved positives vs. negatives plot to 'fold_pos_neg_chai.png'
+Saved feature importances with stability to 'feature_importance_chai_strict.csv'
+OOF AUC (no leakage): 0.779
+ROC curve saved to 'roc_curve_oof_chai.png'
+Traceback (most recent call last):
+  File "/projects/ilfgrid/data/carlo/thesis/rf-score/python-scripts/chai/chai_rf_score_strict.py", line 199, in <module>
+    df.to_csv(
+  File "/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/pandas/util/_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+  File "/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/pandas/core/generic.py", line 3967, in to_csv
+    return DataFrameRenderer(formatter).to_csv(
+  File "/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/pandas/io/formats/format.py", line 1014, in to_csv
+    csv_formatter.save()
+  File "/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/pandas/io/formats/csvs.py", line 251, in save
+    with get_handle(
+  File "/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/pandas/io/common.py", line 749, in get_handle
+    check_parent_directory(str(handle))
+  File "/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/pandas/io/common.py", line 616, in check_parent_directory
+    raise OSError(rf"Cannot save file into a non-existent directory: '{parent}'")
+OSError: Cannot save file into a non-existent directory: '/projects/ilfgrid/data/carlo/GPCR_peptide_benchmarking/classifier_benchmark/models/Chai-1-868_rf_score_strict'

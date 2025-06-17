@@ -1,0 +1,3 @@
+Loaded miniconda shell environment for bash
+/var/spool/slurm//job278684/slurm_script: line 17: 3518621 Killed                  python3 /projects/ilfgrid/data/carlo/thesis/rf-score/python-scripts/elegans/rf-training-score_strict_forward.py
+slurmstepd: error: Detected 2 oom-kill event(s) in StepId=278684.batch cgroup. Some of your processes may have been killed by the cgroup out-of-memory handler.

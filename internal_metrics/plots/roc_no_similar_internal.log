@@ -1,0 +1,135 @@
+INFO:root:Processing model Chai-1-868
+INFO:root:Number of predictions: 1363
+INFO:root:Number of dropped NaNs in predictions: 52
+INFO:root:Number of predictions after filtering: 711
+WARNING:root:Number of predictions (711) does not match the number of ground truth values (743)
+INFO:root:Processing model Chai-1-868-msa
+INFO:root:Number of predictions: 1363
+INFO:root:Number of dropped NaNs in predictions: 52
+INFO:root:Number of predictions after filtering: 711
+WARNING:root:Number of predictions (711) does not match the number of ground truth values (743)
+INFO:root:Processing model AF3_seed_715
+INFO:root:Number of predictions: 1362
+INFO:root:Number of dropped NaNs in predictions: 5
+INFO:root:Number of predictions after filtering: 739
+WARNING:root:Number of predictions (739) does not match the number of ground truth values (743)
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+WARNING:matplotlib.font_manager:findfont: Font family 'Helvetica' not found.
+INFO:root:Wrote ROC curve to /projects/ilfgrid/data/carlo/thesis/internal_metrics/plots/roc_no_similar_internal.svg (png and svg)

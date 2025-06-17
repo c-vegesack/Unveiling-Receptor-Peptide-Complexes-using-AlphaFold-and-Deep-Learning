@@ -1,0 +1,8 @@
+Loaded miniconda shell environment for bash
+
+EnvironmentLocationNotFound: Not a conda environment: /home/mnq324/.conda/envs/spoc-carlo
+
+Traceback (most recent call last):
+  File "/projects/ilfgrid/data/carlo/thesis/rf-score/python-scripts/elegans/rf-training-score_strict_forward.py", line 1, in <module>
+    import pandas as pd
+ModuleNotFoundError: No module named 'pandas'

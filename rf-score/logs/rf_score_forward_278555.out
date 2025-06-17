@@ -1,0 +1,317 @@
+Loaded miniconda shell environment for bash
+Feature 'avg_n_models' -> AUC: 0.783
+Feature 'max_n_models' -> AUC: 0.660
+Feature 'num_contacts_with_max_n_models' -> AUC: 0.779
+Feature 'num_unique_contacts' -> AUC: 0.757
+Feature 'mean_contacts_across_predictions' -> AUC: 0.773
+Feature 'min_contacts_across_predictions' -> AUC: 0.780
+Feature 'iptm_mean' -> AUC: 0.821
+Feature 'iptm_min' -> AUC: 0.819
+Feature 'iptm_max' -> AUC: 0.806
+Feature 'best_num_residue_contacts' -> AUC: 0.757
+Feature 'best_if_residues' -> AUC: 0.762
+Feature 'best_plddt_max' -> AUC: 0.807
+Feature 'best_plddt_avg' -> AUC: 0.821
+Feature 'best_plddt_min' -> AUC: 0.745
+Feature 'best_pae_min' -> AUC: 0.843
+Feature 'best_pae_avg' -> AUC: 0.827
+Feature 'best_pae_max' -> AUC: 0.740
+Feature 'best_ptm' -> AUC: 0.643
+Feature 'best_iptm' -> AUC: 0.804
+Feature 'best_contact_score_max' -> AUC: 0.820
+Feature 'best_contact_score_avg' -> AUC: 0.809
+Feature 'best_contact_score_median' -> AUC: 0.817
+Feature 'best_if_residues_percent' -> AUC: 0.786
+Feature 'peptide_plddt' -> AUC: 0.717
+Feature 'best_all_disorder_percent' -> AUC: 0.555
+Feature 'best_unfiltered_if_pae_mean' -> AUC: 0.824
+Feature 'contacts_per_pae' -> AUC: 0.794
+Feature 'total_aa_length' -> AUC: 0.577
+Feature 'best_backbone_percent' -> AUC: 0.499
+Feature 'best_replusive_contact_percent' -> AUC: 0.499
+Feature 'best_h_bond_percent' -> AUC: 0.715
+Feature 'best_salt_bridge_percent' -> AUC: 0.712
+Feature 'best_other_contact_percent' -> AUC: 0.702
+Feature 'best_pae_diff_mean' -> AUC: 0.736
+Feature 'best_plddt_diff_mean' -> AUC: 0.749
+Feature 'best_atom_contacts_per_residue_avg' -> AUC: 0.800
+Feature 'LIS_min' -> AUC: 0.835
+Feature 'LIS_max' -> AUC: 0.829
+Feature 'LIS_avg' -> AUC: 0.833
+Feature 'LIA_min' -> AUC: 0.789
+Feature 'LIA_max' -> AUC: 0.775
+Feature 'LIA_avg' -> AUC: 0.779
+Feature 'cosine_similarity' -> AUC: 0.512
+Adding feature 'best_pae_min' with AUC = 0.843
+Feature 'avg_n_models' -> AUC: 0.838
+Feature 'max_n_models' -> AUC: 0.845
+Feature 'num_contacts_with_max_n_models' -> AUC: 0.841
+Feature 'num_unique_contacts' -> AUC: 0.843
+Feature 'mean_contacts_across_predictions' -> AUC: 0.849
+Feature 'min_contacts_across_predictions' -> AUC: 0.846
+Feature 'iptm_mean' -> AUC: 0.855
+Feature 'iptm_min' -> AUC: 0.849
+Feature 'iptm_max' -> AUC: 0.850
+Feature 'best_num_residue_contacts' -> AUC: 0.843
+Feature 'best_if_residues' -> AUC: 0.846
+Feature 'best_plddt_max' -> AUC: 0.843
+Feature 'best_plddt_avg' -> AUC: 0.851
+Feature 'best_plddt_min' -> AUC: 0.845
+Feature 'best_pae_avg' -> AUC: 0.842
+Feature 'best_pae_max' -> AUC: 0.841
+Feature 'best_ptm' -> AUC: 0.844
+Feature 'best_iptm' -> AUC: 0.848
+Feature 'best_contact_score_max' -> AUC: 0.843
+Feature 'best_contact_score_avg' -> AUC: 0.843
+Feature 'best_contact_score_median' -> AUC: 0.850
+Feature 'best_if_residues_percent' -> AUC: 0.854
+Feature 'peptide_plddt' -> AUC: 0.853
+Feature 'best_all_disorder_percent' -> AUC: 0.829
+Feature 'best_unfiltered_if_pae_mean' -> AUC: 0.849
+Feature 'contacts_per_pae' -> AUC: 0.844
+Feature 'total_aa_length' -> AUC: 0.844
+Feature 'best_backbone_percent' -> AUC: 0.843
+Feature 'best_replusive_contact_percent' -> AUC: 0.843
+Feature 'best_h_bond_percent' -> AUC: 0.834
+Feature 'best_salt_bridge_percent' -> AUC: 0.843
+Feature 'best_other_contact_percent' -> AUC: 0.840
+Feature 'best_pae_diff_mean' -> AUC: 0.833
+Feature 'best_plddt_diff_mean' -> AUC: 0.844
+Feature 'best_atom_contacts_per_residue_avg' -> AUC: 0.851
+Feature 'LIS_min' -> AUC: 0.850
+Feature 'LIS_max' -> AUC: 0.847
+Feature 'LIS_avg' -> AUC: 0.848
+Feature 'LIA_min' -> AUC: 0.855
+Feature 'LIA_max' -> AUC: 0.861
+Feature 'LIA_avg' -> AUC: 0.849
+Feature 'cosine_similarity' -> AUC: 0.854
+Adding feature 'LIA_max' with AUC = 0.861
+Feature 'avg_n_models' -> AUC: 0.850
+Feature 'max_n_models' -> AUC: 0.859
+Feature 'num_contacts_with_max_n_models' -> AUC: 0.857
+Feature 'num_unique_contacts' -> AUC: 0.868
+Feature 'mean_contacts_across_predictions' -> AUC: 0.863
+Feature 'min_contacts_across_predictions' -> AUC: 0.858
+Feature 'iptm_mean' -> AUC: 0.872
+Feature 'iptm_min' -> AUC: 0.870
+Feature 'iptm_max' -> AUC: 0.858
+Feature 'best_num_residue_contacts' -> AUC: 0.859
+Feature 'best_if_residues' -> AUC: 0.860
+Feature 'best_plddt_max' -> AUC: 0.860
+Feature 'best_plddt_avg' -> AUC: 0.870
+Feature 'best_plddt_min' -> AUC: 0.861
+Feature 'best_pae_avg' -> AUC: 0.852
+Feature 'best_pae_max' -> AUC: 0.867
+Feature 'best_ptm' -> AUC: 0.853
+Feature 'best_iptm' -> AUC: 0.856
+Feature 'best_contact_score_max' -> AUC: 0.857
+Feature 'best_contact_score_avg' -> AUC: 0.857
+Feature 'best_contact_score_median' -> AUC: 0.860
+Feature 'best_if_residues_percent' -> AUC: 0.873
+Feature 'peptide_plddt' -> AUC: 0.870
+Feature 'best_all_disorder_percent' -> AUC: 0.847
+Feature 'best_unfiltered_if_pae_mean' -> AUC: 0.855
+Feature 'contacts_per_pae' -> AUC: 0.861
+Feature 'total_aa_length' -> AUC: 0.858
+Feature 'best_backbone_percent' -> AUC: 0.858
+Feature 'best_replusive_contact_percent' -> AUC: 0.858
+Feature 'best_h_bond_percent' -> AUC: 0.849
+Feature 'best_salt_bridge_percent' -> AUC: 0.857
+Feature 'best_other_contact_percent' -> AUC: 0.853
+Feature 'best_pae_diff_mean' -> AUC: 0.859
+Feature 'best_plddt_diff_mean' -> AUC: 0.859
+Feature 'best_atom_contacts_per_residue_avg' -> AUC: 0.856
+Feature 'LIS_min' -> AUC: 0.857
+Feature 'LIS_max' -> AUC: 0.853
+Feature 'LIS_avg' -> AUC: 0.855
+Feature 'LIA_min' -> AUC: 0.857
+Feature 'LIA_avg' -> AUC: 0.857
+Feature 'cosine_similarity' -> AUC: 0.866
+Adding feature 'best_if_residues_percent' with AUC = 0.873
+Feature 'avg_n_models' -> AUC: 0.866
+Feature 'max_n_models' -> AUC: 0.877
+Feature 'num_contacts_with_max_n_models' -> AUC: 0.871
+Feature 'num_unique_contacts' -> AUC: 0.873
+Feature 'mean_contacts_across_predictions' -> AUC: 0.869
+Feature 'min_contacts_across_predictions' -> AUC: 0.870
+Feature 'iptm_mean' -> AUC: 0.878
+Feature 'iptm_min' -> AUC: 0.873
+Feature 'iptm_max' -> AUC: 0.860
+Feature 'best_num_residue_contacts' -> AUC: 0.869
+Feature 'best_if_residues' -> AUC: 0.872
+Feature 'best_plddt_max' -> AUC: 0.874
+Feature 'best_plddt_avg' -> AUC: 0.875
+Feature 'best_plddt_min' -> AUC: 0.874
+Feature 'best_pae_avg' -> AUC: 0.871
+Feature 'best_pae_max' -> AUC: 0.875
+Feature 'best_ptm' -> AUC: 0.866
+Feature 'best_iptm' -> AUC: 0.864
+Feature 'best_contact_score_max' -> AUC: 0.866
+Feature 'best_contact_score_avg' -> AUC: 0.866
+Feature 'best_contact_score_median' -> AUC: 0.867
+Feature 'peptide_plddt' -> AUC: 0.883
+Feature 'best_all_disorder_percent' -> AUC: 0.871
+Feature 'best_unfiltered_if_pae_mean' -> AUC: 0.869
+Feature 'contacts_per_pae' -> AUC: 0.875
+Feature 'total_aa_length' -> AUC: 0.868
+Feature 'best_backbone_percent' -> AUC: 0.875
+Feature 'best_replusive_contact_percent' -> AUC: 0.875
+Feature 'best_h_bond_percent' -> AUC: 0.872
+Feature 'best_salt_bridge_percent' -> AUC: 0.877
+Feature 'best_other_contact_percent' -> AUC: 0.874
+Feature 'best_pae_diff_mean' -> AUC: 0.872
+Feature 'best_plddt_diff_mean' -> AUC: 0.871
+Feature 'best_atom_contacts_per_residue_avg' -> AUC: 0.868
+Feature 'LIS_min' -> AUC: 0.875
+Feature 'LIS_max' -> AUC: 0.866
+Feature 'LIS_avg' -> AUC: 0.868
+Feature 'LIA_min' -> AUC: 0.874
+Feature 'LIA_avg' -> AUC: 0.867
+Feature 'cosine_similarity' -> AUC: 0.866
+Adding feature 'peptide_plddt' with AUC = 0.883
+Feature 'avg_n_models' -> AUC: 0.875
+Feature 'max_n_models' -> AUC: 0.883
+Feature 'num_contacts_with_max_n_models' -> AUC: 0.878
+Feature 'num_unique_contacts' -> AUC: 0.883
+Feature 'mean_contacts_across_predictions' -> AUC: 0.881
+Feature 'min_contacts_across_predictions' -> AUC: 0.881
+Feature 'iptm_mean' -> AUC: 0.889
+Feature 'iptm_min' -> AUC: 0.888
+Feature 'iptm_max' -> AUC: 0.882
+Feature 'best_num_residue_contacts' -> AUC: 0.880
+Feature 'best_if_residues' -> AUC: 0.883
+Feature 'best_plddt_max' -> AUC: 0.872
+Feature 'best_plddt_avg' -> AUC: 0.875
+Feature 'best_plddt_min' -> AUC: 0.878
+Feature 'best_pae_avg' -> AUC: 0.882
+Feature 'best_pae_max' -> AUC: 0.889
+Feature 'best_ptm' -> AUC: 0.880
+Feature 'best_iptm' -> AUC: 0.880
+Feature 'best_contact_score_max' -> AUC: 0.872
+Feature 'best_contact_score_avg' -> AUC: 0.875
+Feature 'best_contact_score_median' -> AUC: 0.877
+Feature 'best_all_disorder_percent' -> AUC: 0.878
+Feature 'best_unfiltered_if_pae_mean' -> AUC: 0.879
+Feature 'contacts_per_pae' -> AUC: 0.879
+Feature 'total_aa_length' -> AUC: 0.880
+Feature 'best_backbone_percent' -> AUC: 0.881
+Feature 'best_replusive_contact_percent' -> AUC: 0.881
+Feature 'best_h_bond_percent' -> AUC: 0.882
+Feature 'best_salt_bridge_percent' -> AUC: 0.880
+Feature 'best_other_contact_percent' -> AUC: 0.882
+Feature 'best_pae_diff_mean' -> AUC: 0.876
+Feature 'best_plddt_diff_mean' -> AUC: 0.880
+Feature 'best_atom_contacts_per_residue_avg' -> AUC: 0.880
+Feature 'LIS_min' -> AUC: 0.880
+Feature 'LIS_max' -> AUC: 0.875
+Feature 'LIS_avg' -> AUC: 0.880
+Feature 'LIA_min' -> AUC: 0.879
+Feature 'LIA_avg' -> AUC: 0.873
+Feature 'cosine_similarity' -> AUC: 0.882
+Adding feature 'iptm_mean' with AUC = 0.889
+Feature 'avg_n_models' -> AUC: 0.873
+Feature 'max_n_models' -> AUC: 0.890
+Feature 'num_contacts_with_max_n_models' -> AUC: 0.884
+Feature 'num_unique_contacts' -> AUC: 0.893
+Feature 'mean_contacts_across_predictions' -> AUC: 0.886
+Feature 'min_contacts_across_predictions' -> AUC: 0.883
+Feature 'iptm_min' -> AUC: 0.888
+Feature 'iptm_max' -> AUC: 0.881
+Feature 'best_num_residue_contacts' -> AUC: 0.886
+Feature 'best_if_residues' -> AUC: 0.891
+Feature 'best_plddt_max' -> AUC: 0.883
+Feature 'best_plddt_avg' -> AUC: 0.883
+Feature 'best_plddt_min' -> AUC: 0.889
+Feature 'best_pae_avg' -> AUC: 0.885
+Feature 'best_pae_max' -> AUC: 0.893
+Feature 'best_ptm' -> AUC: 0.883
+Feature 'best_iptm' -> AUC: 0.884
+Feature 'best_contact_score_max' -> AUC: 0.878
+Feature 'best_contact_score_avg' -> AUC: 0.882
+Feature 'best_contact_score_median' -> AUC: 0.888
+Feature 'best_all_disorder_percent' -> AUC: 0.887
+Feature 'best_unfiltered_if_pae_mean' -> AUC: 0.881
+Feature 'contacts_per_pae' -> AUC: 0.889
+Feature 'total_aa_length' -> AUC: 0.882
+Feature 'best_backbone_percent' -> AUC: 0.890
+Feature 'best_replusive_contact_percent' -> AUC: 0.890
+Feature 'best_h_bond_percent' -> AUC: 0.886
+Feature 'best_salt_bridge_percent' -> AUC: 0.888
+Feature 'best_other_contact_percent' -> AUC: 0.888
+Feature 'best_pae_diff_mean' -> AUC: 0.883
+Feature 'best_plddt_diff_mean' -> AUC: 0.883
+Feature 'best_atom_contacts_per_residue_avg' -> AUC: 0.885
+Feature 'LIS_min' -> AUC: 0.882
+Feature 'LIS_max' -> AUC: 0.884
+Feature 'LIS_avg' -> AUC: 0.882
+Feature 'LIA_min' -> AUC: 0.888
+Feature 'LIA_avg' -> AUC: 0.884
+Feature 'cosine_similarity' -> AUC: 0.886
+Adding feature 'num_unique_contacts' with AUC = 0.893
+Feature 'avg_n_models' -> AUC: 0.882
+Feature 'max_n_models' -> AUC: 0.887
+Feature 'num_contacts_with_max_n_models' -> AUC: 0.888
+Feature 'mean_contacts_across_predictions' -> AUC: 0.888
+Feature 'min_contacts_across_predictions' -> AUC: 0.887
+Feature 'iptm_min' -> AUC: 0.885
+Feature 'iptm_max' -> AUC: 0.879
+Feature 'best_num_residue_contacts' -> AUC: 0.885
+Feature 'best_if_residues' -> AUC: 0.889
+Feature 'best_plddt_max' -> AUC: 0.883
+Feature 'best_plddt_avg' -> AUC: 0.885
+Feature 'best_plddt_min' -> AUC: 0.887
+Feature 'best_pae_avg' -> AUC: 0.887
+Feature 'best_pae_max' -> AUC: 0.892
+Feature 'best_ptm' -> AUC: 0.882
+Feature 'best_iptm' -> AUC: 0.885
+Feature 'best_contact_score_max' -> AUC: 0.880
+Feature 'best_contact_score_avg' -> AUC: 0.882
+Feature 'best_contact_score_median' -> AUC: 0.887
+Feature 'best_all_disorder_percent' -> AUC: 0.888
+Feature 'best_unfiltered_if_pae_mean' -> AUC: 0.886
+Feature 'contacts_per_pae' -> AUC: 0.889
+Feature 'total_aa_length' -> AUC: 0.886
+Feature 'best_backbone_percent' -> AUC: 0.888
+Feature 'best_replusive_contact_percent' -> AUC: 0.888
+Feature 'best_h_bond_percent' -> AUC: 0.886
+Feature 'best_salt_bridge_percent' -> AUC: 0.888
+Feature 'best_other_contact_percent' -> AUC: 0.889
+Feature 'best_pae_diff_mean' -> AUC: 0.888
+Feature 'best_plddt_diff_mean' -> AUC: 0.883
+Feature 'best_atom_contacts_per_residue_avg' -> AUC: 0.883
+Feature 'LIS_min' -> AUC: 0.884
+Feature 'LIS_max' -> AUC: 0.883
+Feature 'LIS_avg' -> AUC: 0.883
+Feature 'LIA_min' -> AUC: 0.893
+Feature 'LIA_avg' -> AUC: 0.890
+Feature 'cosine_similarity' -> AUC: 0.885
+No significant improvement. Stopping forward selection.
+Final selected features:
+ - best_pae_min
+ - LIA_max
+ - best_if_residues_percent
+ - peptide_plddt
+ - iptm_mean
+ - num_unique_contacts
+Saved fold metrics to 'fold_metrics_af3_715.csv'
+Total runtime: 1053.25 seconds
+Traceback (most recent call last):
+  File "/projects/ilfgrid/data/carlo/thesis/rf-score/python-scripts/af_715/af_715_rf_score_forward.py", line 157, in <module>
+    plt.savefig("/projects/ilfgrid/data/carlo/thesis/rf-score/plots/rf/af_715/fold_sizes_af3_715_forward.png")
+  File "/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/matplotlib/pyplot.py", line 1251, in savefig
+    res = fig.savefig(*args, **kwargs)  # type: ignore[func-returns-value]
+  File "/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/matplotlib/figure.py", line 3490, in savefig
+    self.canvas.print_figure(fname, **kwargs)
+  File "/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/matplotlib/backend_bases.py", line 2184, in print_figure
+    result = print_method(
+  File "/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/matplotlib/backend_bases.py", line 2040, in <lambda>
+    print_method = functools.wraps(meth)(lambda *args, **kwargs: meth(
+  File "/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/matplotlib/backends/backend_agg.py", line 481, in print_png
+    self._print_pil(filename_or_obj, "png", pil_kwargs, metadata)
+  File "/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/matplotlib/backends/backend_agg.py", line 430, in _print_pil
+    mpl.image.imsave(
+  File "/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/matplotlib/image.py", line 1657, in imsave
+    image.save(fname, **pil_kwargs)
+  File "/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/PIL/Image.py", line 2576, in save
+    fp = builtins.open(filename, "w+b")
+FileNotFoundError: [Errno 2] No such file or directory: '/projects/ilfgrid/data/carlo/thesis/rf-score/plots/rf/af_715/fold_sizes_af3_715_forward.png'

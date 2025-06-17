@@ -1,0 +1,5 @@
+Loaded miniconda shell environment for bash
+Traceback (most recent call last):
+  File "/projects/ilfgrid/data/carlo/thesis/rf-score/python-scripts/af_715/af_715_rf_score_strict_correlation.py", line 50, in <module>
+    filtered_features = remove_highly_correlated_features(X_current, threshold)
+NameError: name 'X_current' is not defined

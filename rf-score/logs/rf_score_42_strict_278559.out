@@ -1,0 +1,55 @@
+Loaded miniconda shell environment for bash
+Best hyperparameters:
+ - bootstrap: False
+ - criterion: log_loss
+ - max_depth: 3
+ - min_samples_split: 2
+ - n_estimators: 150
+Retaining 20 features out of 43
+Best hyperparameters:
+ - bootstrap: False
+ - criterion: gini
+ - max_depth: 3
+ - min_samples_split: 2
+ - n_estimators: 150
+Retaining 17 features out of 20
+Best hyperparameters:
+ - bootstrap: False
+ - criterion: gini
+ - max_depth: 3
+ - min_samples_split: 2
+ - n_estimators: 200
+Retaining 16 features out of 17
+Best hyperparameters:
+ - bootstrap: False
+ - criterion: gini
+ - max_depth: 3
+ - min_samples_split: 2
+ - n_estimators: 200
+Retaining 16 features out of 16
+Final selected features:
+ - min_contacts_across_predictions
+ - best_num_residue_contacts
+ - best_plddt_max
+ - best_plddt_avg
+ - best_plddt_min
+ - best_pae_avg
+ - best_contact_score_max
+ - best_contact_score_avg
+ - best_contact_score_median
+ - best_unfiltered_if_pae_mean
+ - contacts_per_pae
+ - best_plddt_diff_mean
+ - LIS_min
+ - LIS_max
+ - LIS_avg
+ - LIA_min
+Saved fold metrics to 'fold_metrics_af3_42.csv'
+Total runtime: 61.21 seconds
+Saved fold size plot to 'fold_sizes_af3_42.png'
+Saved positives vs. negatives plot to 'fold_pos_neg_af3_42.png'
+Saved feature importances with stability to 'feature_importance_af3_42_strict.csv'
+OOF AUC (no leakage): 0.823
+ROC curve saved to 'roc_curve_oof_af3_42.png'
+Total runtime: 61.84 seconds
+Saved predictions to 'predictions.csv'

@@ -1,0 +1,40 @@
+Loaded miniconda shell environment for bash
+Threshold 0.80 -> Best AUC: 0.8300
+Threshold 0.85 -> Best AUC: 0.8505
+Threshold 0.90 -> Best AUC: 0.8441
+Threshold 0.95 -> Best AUC: 0.8398
+
+Best threshold 0.85 with AUC 0.8505
+Retaining 14 features out of 14
+Threshold 0.80 -> Best AUC: 0.8505
+Threshold 0.85 -> Best AUC: 0.8505
+Threshold 0.90 -> Best AUC: 0.8505
+Threshold 0.95 -> Best AUC: 0.8505
+
+Best threshold 0.8 with AUC 0.8505
+Retaining 14 features out of 14
+
+Final selected features:
+ - avg_n_models
+ - iptm_max
+ - best_pae_max
+ - best_ptm
+ - peptide_plddt
+ - best_all_disorder_percent
+ - total_aa_length
+ - best_h_bond_percent
+ - best_salt_bridge_percent
+ - best_other_contact_percent
+ - best_pae_diff_mean
+ - best_plddt_diff_mean
+ - LIA_max
+ - cosine_similarity
+Saved fold metrics to 'fold_metrics_af3_715_corr.csv'
+Total runtime: 98.25 seconds
+Saved fold size plot to 'fold_sizes_af3_715_corr.png'
+Saved positives vs. negatives plot to 'fold_pos_neg_af3_715_corr.png'
+Saved feature importances with stability to 'feature_importance_af3_715_corr_strict.csv'
+OOF AUC (no leakage): 0.845
+ROC curve saved to 'roc_curve_oof_af3_715_corr.png'
+Total runtime: 98.71 seconds
+Saved predictions to 'predictions.csv'

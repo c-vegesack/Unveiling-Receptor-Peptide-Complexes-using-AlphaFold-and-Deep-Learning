@@ -1,0 +1,40 @@
+Loaded miniconda shell environment for bash
+
+Best hyperparameters:
+ - bootstrap: True
+ - criterion: log_loss
+ - max_depth: 7
+ - min_samples_split: 5
+ - n_estimators: 250
+Retaining 38 features out of 42
+
+Best hyperparameters:
+ - bootstrap: True
+ - criterion: log_loss
+ - max_depth: 7
+ - min_samples_split: 5
+ - n_estimators: 250
+Retaining 35 features out of 38
+
+Best hyperparameters:
+ - bootstrap: True
+ - criterion: log_loss
+ - max_depth: 7
+ - min_samples_split: 5
+ - n_estimators: 250
+Retaining 35 features out of 35
+
+🔍 OOF AUC (gene-disjoint, stratified): 0.824
+📈 ROC curve saved to '/projects/ilfgrid/data/carlo/thesis/rf-score/plots/rf/elegans/roc_curve_cv_elegans.png'
+
+📊 Label distribution per fold:
+ - Fold 0: 44 positive, 3258 negative
+ - Fold 1: 66 positive, 2982 negative
+ - Fold 2: 44 positive, 3004 negative
+ - Fold 3: 99 positive, 3203 negative
+ - Fold 4: 72 positive, 2976 negative
+📊 Fold distribution plot saved to '/projects/ilfgrid/data/carlo/thesis/rf-score/plots/rf/elegans/gpcr_fold_distribution_elegans.png'
+Traceback (most recent call last):
+  File "/projects/ilfgrid/data/carlo/thesis/rf-score/python-scripts/elegans/rf-training-score.py", line 160, in <module>
+    rf_final = RandomForestClassifier(**best_rf.get_params(), random_state=RANDOM_STATE)
+TypeError: sklearn.ensemble._forest.RandomForestClassifier() got multiple values for keyword argument 'random_state'

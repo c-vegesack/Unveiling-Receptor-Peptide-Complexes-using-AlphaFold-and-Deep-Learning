@@ -1,0 +1,13 @@
+Loaded miniconda shell environment for bash
+Traceback (most recent call last):
+  File "/projects/ilfgrid/data/carlo/thesis/rf-score/python-scripts/chai/chai_rf_score_strict_forward.py", line 17, in <module>
+    X = df.drop(columns=["identifier", "label", "gene_id"])
+  File "/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/pandas/core/frame.py", line 5581, in drop
+    return super().drop(
+  File "/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/pandas/core/generic.py", line 4788, in drop
+    obj = obj._drop_axis(labels, axis, level=level, errors=errors)
+  File "/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/pandas/core/generic.py", line 4830, in _drop_axis
+    new_axis = axis.drop(labels, errors=errors)
+  File "/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/pandas/core/indexes/base.py", line 7070, in drop
+    raise KeyError(f"{labels[mask].tolist()} not found in axis")
+KeyError: "['label'] not found in axis"

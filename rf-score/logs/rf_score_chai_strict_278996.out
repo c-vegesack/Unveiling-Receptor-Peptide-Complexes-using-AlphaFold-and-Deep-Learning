@@ -1,0 +1,52 @@
+Loaded miniconda shell environment for bash
+Best hyperparameters:
+ - bootstrap: True
+ - criterion: log_loss
+ - max_depth: 3
+ - min_samples_split: 5
+ - n_estimators: 150
+Retaining 27 features out of 35
+Best hyperparameters:
+ - bootstrap: True
+ - criterion: log_loss
+ - max_depth: 3
+ - min_samples_split: 2
+ - n_estimators: 250
+Retaining 27 features out of 27
+Final selected features:
+ - avg_n_models
+ - num_contacts_with_max_n_models
+ - mean_contacts_across_predictions
+ - min_contacts_across_predictions
+ - iptm_mean
+ - iptm_min
+ - iptm_max
+ - best_if_residues
+ - best_plddt_max
+ - best_plddt_avg
+ - best_pae_min
+ - best_pae_avg
+ - best_pae_max
+ - best_ptm
+ - best_iptm
+ - best_contact_score_max
+ - best_contact_score_avg
+ - best_contact_score_median
+ - best_if_residues_percent
+ - best_unfiltered_if_pae_mean
+ - contacts_per_pae
+ - total_aa_length
+ - best_salt_bridge_percent
+ - best_pae_diff_mean
+ - best_plddt_diff_mean
+ - best_atom_contacts_per_residue_avg
+ - cosine_similarity
+Saved fold metrics to 'fold_metrics_chai.csv'
+Total runtime: 38.47 seconds
+Saved fold size plot to 'fold_sizes_chai.png'
+Saved positives vs. negatives plot to 'fold_pos_neg_chai.png'
+Saved feature importances with stability to 'feature_importance_chai_strict.csv'
+OOF AUC (no leakage): 0.776
+ROC curve saved to 'roc_curve_oof_chai.png'
+Total runtime: 38.97 seconds
+Saved predictions to 'predictions.csv'

@@ -1,0 +1,4 @@
+comparison,test_statistic,p_value
+AF3 vs. Chai-1,107036.0,7.653924732075034e-122
+AF3 vs. Chai-1 MSA,107722.0,2.5023563781178973e-121
+Chai-1 vs. Chai-1 MSA,145327.0,9.33414118692567e-88

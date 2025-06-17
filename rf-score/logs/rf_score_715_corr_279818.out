@@ -1,0 +1,61 @@
+Loaded miniconda shell environment for bash
+Threshold 0.70 -> Best AUC: 0.8416
+Threshold 0.80 -> Best AUC: 0.8455
+Threshold 0.90 -> Best AUC: 0.8626
+
+Best threshold 0.9 with AUC 0.8626
+Retaining 15 features out of 15
+Threshold 0.70 -> Best AUC: 0.8416
+Threshold 0.80 -> Best AUC: 0.8594
+Threshold 0.90 -> Best AUC: 0.8626
+
+Best threshold 0.9 with AUC 0.8626
+Retaining 15 features out of 15
+joblib.externals.loky.process_executor._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/joblib/externals/loky/process_executor.py", line 490, in _process_worker
+    r = call_item()
+  File "/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/joblib/externals/loky/process_executor.py", line 291, in __call__
+    return self.fn(*self.args, **self.kwargs)
+  File "/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/joblib/parallel.py", line 606, in __call__
+    return [func(*args, **kwargs) for func, args, kwargs in self.items]
+  File "/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/joblib/parallel.py", line 606, in <listcomp>
+    return [func(*args, **kwargs) for func, args, kwargs in self.items]
+  File "/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 139, in __call__
+    return self.function(*args, **kwargs)
+  File "/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 854, in _fit_and_score
+    estimator = estimator.set_params(**clone(parameters, safe=False))
+  File "/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/base.py", line 283, in set_params
+    raise ValueError(
+ValueError: Invalid parameter 'correlation_threshold' for estimator RandomForestClassifier(random_state=42). Valid parameters are: ['bootstrap', 'ccp_alpha', 'class_weight', 'criterion', 'max_depth', 'max_features', 'max_leaf_nodes', 'max_samples', 'min_impurity_decrease', 'min_samples_leaf', 'min_samples_split', 'min_weight_fraction_leaf', 'monotonic_cst', 'n_estimators', 'n_jobs', 'oob_score', 'random_state', 'verbose', 'warm_start'].
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/projects/ilfgrid/data/carlo/thesis/rf-score/python-scripts/af_715/af_715_rf_score.py", line 92, in <module>
+    grid.fit(X_current, y, groups=groups)
+  File "/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/base.py", line 1389, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File "/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py", line 1024, in fit
+    self._run_search(evaluate_candidates)
+  File "/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py", line 1571, in _run_search
+    evaluate_candidates(ParameterGrid(self.param_grid))
+  File "/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/model_selection/_search.py", line 970, in evaluate_candidates
+    out = parallel(
+  File "/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 77, in __call__
+    return super().__call__(iterable_with_config)
+  File "/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/joblib/parallel.py", line 2071, in __call__
+    return output if self.return_generator else list(output)
+  File "/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/joblib/parallel.py", line 1681, in _get_outputs
+    yield from self._retrieve()
+  File "/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/joblib/parallel.py", line 1783, in _retrieve
+    self._raise_error_fast()
+  File "/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/joblib/parallel.py", line 1858, in _raise_error_fast
+    error_job.get_result(self.timeout)
+  File "/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/joblib/parallel.py", line 757, in get_result
+    return self._return_or_raise()
+  File "/home/mnq324/.conda/envs/spoc-carlo/lib/python3.10/site-packages/joblib/parallel.py", line 772, in _return_or_raise
+    raise self._result
+ValueError: Invalid parameter 'correlation_threshold' for estimator RandomForestClassifier(random_state=42). Valid parameters are: ['bootstrap', 'ccp_alpha', 'class_weight', 'criterion', 'max_depth', 'max_features', 'max_leaf_nodes', 'max_samples', 'min_impurity_decrease', 'min_samples_leaf', 'min_samples_split', 'min_weight_fraction_leaf', 'monotonic_cst', 'n_estimators', 'n_jobs', 'oob_score', 'random_state', 'verbose', 'warm_start'].

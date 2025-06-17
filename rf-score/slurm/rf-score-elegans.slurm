@@ -1,0 +1,17 @@
+#!/bin/bash
+#SBATCH --partition=cpu_jobs
+#SBATCH --qos=cpu
+#SBATCH --nodes=1
+#SBATCH --ntasks-per-node=1
+#SBATCH --cpus-per-task=4
+#SBATCH --mem=512
+#SBATCH --output=../logs/%x_%j.out
+#SBATCH --job-name=rf_training_elegans
+
+
+# Load necessary modules
+module unload miniconda
+module load miniconda/24.5.0
+conda activate /home/mnq324/.conda/envs/spoc-carlo
+export OMP_NUM_THREADS=1
+python3 /projects/ilfgrid/data/carlo/thesis/rf-score/python-scripts/elegans/rf-training-score_forward.py

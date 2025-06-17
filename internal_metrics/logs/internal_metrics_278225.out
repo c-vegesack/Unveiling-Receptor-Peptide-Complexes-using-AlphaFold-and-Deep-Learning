@@ -1,0 +1,8 @@
+Loaded miniconda shell environment for bash
+/projects/ilfgrid/data/carlo/thesis/internal_metrics/python-scripts/internal_metrics_chai-1.py:26: DeprecationWarning: Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future. Ensure you extract a single element from your array before performing this operation. (Deprecated NumPy 1.25.)
+  ptms.append(float(data["ptm"]))
+/projects/ilfgrid/data/carlo/thesis/internal_metrics/python-scripts/internal_metrics_chai-1.py:27: DeprecationWarning: Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future. Ensure you extract a single element from your array before performing this operation. (Deprecated NumPy 1.25.)
+  iptms.append(float(data["iptm"]))
+/projects/ilfgrid/data/carlo/thesis/internal_metrics/python-scripts/internal_metrics_chai-1.py:28: DeprecationWarning: Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future. Ensure you extract a single element from your array before performing this operation. (Deprecated NumPy 1.25.)
+  aggregates.append(float(data["aggregate_score"]))
+Saved to chai1_max_scores.csv

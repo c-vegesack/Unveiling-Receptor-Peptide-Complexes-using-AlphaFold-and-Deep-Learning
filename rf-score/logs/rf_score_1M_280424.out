@@ -1,0 +1,53 @@
+Loaded miniconda shell environment for bash
+Best hyperparameters:
+ - bootstrap: True
+ - criterion: gini
+ - max_depth: 5
+ - min_samples_split: 5
+ - n_estimators: 150
+Retaining 29 features out of 40
+Best hyperparameters:
+ - bootstrap: True
+ - criterion: gini
+ - max_depth: 7
+ - min_samples_split: 2
+ - n_estimators: 150
+Retaining 29 features out of 29
+Final selected features:
+ - num_residue_contacts
+ - num_residues
+ - contact_score_avg
+ - contact_score_median
+ - contact_score_max
+ - ptm
+ - iptm
+ - unfiltered_if_pae_mean
+ - all_plddt_mean
+ - all_plddt_min
+ - all_plddt_max
+ - peptide_plddt
+ - if_residues_percent
+ - contacts_per_pae
+ - total_length
+ - best_other_contact_percent
+ - best_plddt_diff_mean
+ - best_atom_contacts_per_residue_avg
+ - cosine_similarity
+ - LIS_min
+ - LIS_max
+ - LIS_avg
+ - LIA_min
+ - LIA_max
+ - LIA_avg
+ - plddt_min
+ - plddt_avg
+ - plddt_max
+ - pae_avg
+Saved fold metrics to 'fold_metrics_af_1M.csv'
+Total runtime: 42.47 seconds
+Saved fold size plot to 'fold_sizes_af_1M.png'
+Saved positives vs. negatives plot to 'fold_pos_neg_af_1M.png'
+Saved feature importances with stability to 'feature_importance_af_1M.csv'
+OOF AUC (no leakage): 0.864
+ROC curve saved to 'roc_curve_oof_af_1M.png'
+Saved predictions to 'predictions.csv'
